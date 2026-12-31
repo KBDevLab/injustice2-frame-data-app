@@ -1,0 +1,78 @@
+﻿INJUSTICE 2 FRAME DATA   (test version 0.12)
+===========================================
+
+Shows live frame data in Injustice 2 PRACTICE MODE: who can act first and by
+how much, what you can punish with, gaps in strings, combo damage and a frame
+meter. For the Steam version of the game on Windows 10 or 11.
+
+
+START
+-----
+1. Unpack the zip into a normal folder first. Do not run it from inside the zip.
+2. Double-click I2FrameData.exe. Its icon (+9) appears next to the clock,
+   maybe behind the little arrow.
+3. In the game: Practice, pick the characters, wait for the stage to load.
+   The panels appear by themselves. In menus and all other modes they are gone.
+
+Windows may say "Windows protected your PC", because the program is new and
+unsigned. Only continue (More info > Run anyway) if you got this file straight
+from the person who made it for you. An antivirus can also complain, because the
+program reads the game's memory. That is how it gets the frames.
+
+It works with the game windowed or borderless. Fullscreen should work too on
+Windows 10 and 11, but is not tested yet. If you see no panels there: right-click Injustice2.exe > Properties >
+Compatibility, untick "Disable fullscreen optimizations", or choose borderless
+in the game's video options.
+
+
+KEYS (while a practice match is running)
+----------------------------------------
+F6  hide or show everything       F8  stream mode: bigger, fewer words
+F7  next colour theme             F9  frame meter on or off
+
+Right-click the +9 icon for these options, the panel position, your best combos,
+a problem report, and Exit.
+
+
+WHAT IT SHOWS
+-------------
+Top line         The last move that fighter did and its start-up, active and
+                 recovery frames, also when it hit nothing.
+Big number       How many frames sooner (+) or later (-) that fighter can act.
+= OFFICIAL       Same as the game's own number for that move.
+THIS TIME        The move landed later than its fastest frame, so the attacker
+                 comes out better than the official number. Both are right:
+                 official = lands as early as possible, big number = this time.
+≠ OFFICIAL       Different for another reason, such as a hit in the air.
+?                Could not be measured. It never guesses.
+Under the one    Moves that are fast enough to punish, with their startup.
+who blocked      Amber = needs perfect timing. It does not know the distance.
+Under the        GAP 2 = the blocker was free for 2 frames between two hits.
+attacker         On hit: the combo with its damage (35.0% = 350 points in game).
+PUNISH!          You hit them while they were recovering from a blocked move.
+
+Frame meter: green startup, red active, blue recovery, yellow hit or blocked.
+Resetting practice mode (Select) clears the panels too. Your ten best combos per
+character are saved while you play as player 1.
+
+
+GOOD TO KNOW
+------------
+- It only reads the game. It never changes the game's memory or files.
+- It is made for offline practice. It hides itself everywhere else, but please
+  close it before you play online.
+- It sends nothing over the internet.
+- Less sure so far: numbers after hits in the air, Nightwing (the game mixes his
+  data with Damian's), mirror matches (names can show as ?), and combo damage if
+  you play with gear stats.
+
+
+SOMETHING WRONG?
+----------------
+Right-click the +9 icon > "Save a problem report", then send the file
+problem-report.txt back, with a word about what you did. It holds your Windows
+version, screen sizes and the last results, but no names or folders.
+
+To remove it: Exit from the icon's menu, then delete the folder.
+
+Not affiliated with NetherRealm Studios, Warner Bros. or DC.

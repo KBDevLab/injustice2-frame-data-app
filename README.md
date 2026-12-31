@@ -1,0 +1,52 @@
+<img src="logo.png" width="110" align="right" alt="Logo">
+
+# Injustice 2 Frame Data (test version)
+
+Live frame data on screen in Injustice 2 **practice mode**: who can act first and by how much, what you can punish with, gaps in strings, combo damage and a frame meter.
+
+### [Download the newest version](../../releases/latest)
+
+For the Steam version of the game on Windows 10 or 11. This page has only the download and the guide, not the source code.
+
+![Frame data, punishes, string gaps and the frame meter](panels.png)
+
+![Combo tracker](combo.png)
+
+## Start
+
+1. Download the zip and unpack it into a normal folder. Don't run it from inside the zip.
+2. Open `I2FrameData.exe`. A **+9** icon appears next to the clock.
+3. In the game, start practice mode. The panels appear once the stage has loaded.
+
+Windows may warn about an unknown program, because it is new and unsigned. An antivirus may also complain, because it reads the game's memory; that is how it gets the frames. Only download it from this page.
+
+No panels? Set the game to borderless or windowed. Fullscreen has not been tested yet.
+
+## Keys
+
+| Key | What it does |
+|---|---|
+| F6 | Hide or show everything |
+| F7 | Next color theme |
+| F8 | Stream mode: bigger, fewer words |
+| F9 | Frame meter on or off |
+
+Right-click the **+9** icon for more options, including the panel position. The [full guide](READ%20ME%20FIRST.txt) explains everything on the screen.
+
+## Good to know
+
+- It only reads the game. It never changes the game's memory or files, and it sends nothing over the internet.
+- It is for offline practice and hides itself in other modes. Online modes have not been tested, so **close it before you play online**.
+- Less sure so far: numbers after hits in the air, Nightwing, mirror matches, the names of forward and back throws, and combo damage with gear stats.
+
+## Updating
+
+Choose Exit from the **+9** icon, then unpack the new zip over the old folder. Your settings and best combos stay.
+
+## Something wrong?
+
+Right-click the **+9** icon, choose **Save a problem report**, and send the file to the person who gave you this link. It contains no names or folders.
+
+---
+
+Unofficial fan-made tool. Not affiliated with NetherRealm Studios, Warner Bros. or DC.
