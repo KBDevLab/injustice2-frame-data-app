@@ -1,4 +1,4 @@
-﻿INJUSTICE 2 FRAME DATA   (test version 0.12)
+﻿INJUSTICE 2 FRAME DATA   (test version 0.13)
 ===========================================
 
 Shows live frame data in Injustice 2 PRACTICE MODE: who can act first and by
@@ -43,6 +43,8 @@ Big number       How many frames sooner (+) or later (-) that fighter can act.
 THIS TIME        The move landed later than its fastest frame, so the attacker
                  comes out better than the official number. Both are right:
                  official = lands as early as possible, big number = this time.
+END OF COMBO     The last hit of a combo. It is not compared with the official number,
+                 because the height of the hit changes it.
 ≠ OFFICIAL       Different for another reason, such as a hit in the air.
 ?                Could not be measured. It never guesses.
 Under the one    Moves that are fast enough to punish, with their startup.
@@ -62,6 +64,7 @@ GOOD TO KNOW
 - It is made for offline practice. It hides itself everywhere else, but please
   close it before you play online.
 - It sends nothing over the internet.
+- Known: Darkseid's 2,2,1+3 shows as 2,2,THROW, without its official number.
 - Less sure so far: numbers after hits in the air, Nightwing (the game mixes his
   data with Damian's), mirror matches (names can show as ?), and combo damage if
   you play with gear stats.
@@ -70,7 +73,8 @@ GOOD TO KNOW
 SOMETHING WRONG?
 ----------------
 Right-click the +9 icon > "Save a problem report", then send the file
-problem-report.txt back, with a word about what you did. It holds your Windows
+problem-report.txt back, with a word about what you did. Found this on X? Reply
+to that post with the character and the move. It holds your Windows
 version, screen sizes and the last results, but no names or folders.
 
 To remove it: Exit from the icon's menu, then delete the folder.

@@ -37,6 +37,7 @@ Right-click the **+9** icon for more options, including the panel position. The 
 
 - It only reads the game. It never changes the game's memory or files, and it sends nothing over the internet.
 - It is for offline practice and hides itself in other modes. Online modes have not been tested, so **close it before you play online**.
+- Known: Darkseid's 2,2,1+3 shows as 2,2,THROW, without its official number.
 - Less sure so far: numbers after hits in the air, Nightwing, mirror matches, the names of forward and back throws, and combo damage with gear stats.
 
 ## Updating
@@ -45,7 +46,7 @@ Choose Exit from the **+9** icon, then unpack the new zip over the old folder. Y
 
 ## Something wrong?
 
-Right-click the **+9** icon, choose **Save a problem report**, and send the file to the person who gave you this link. It contains no names or folders.
+Right-click the **+9** icon, choose **Save a problem report**, and send the file to the person who gave you this link. Found this on X? Reply to that post with the character and the move. The report contains no names or folders.
 
 ---
 
