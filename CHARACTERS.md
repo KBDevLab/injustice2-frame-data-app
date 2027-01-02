@@ -31,9 +31,9 @@ A move counts when the number measured in a match was exactly the official one.
 
 ⬜ Aquaman, Atom, Atrocitus, Bane, Batman, Black Adam, Black Canary, Blue Beetle, Captain Cold, Catwoman, Cheetah, Cyborg, Damian Wayne (Robin), Deadshot, Donatello, Enchantress, Firestorm, Gorilla Grodd, Green Lantern, Hellboy, The Joker, Leonardo, Michelangelo, Poison Ivy, Raiden, Raphael, Red Hood, Scarecrow, Starfire, Sub-Zero, Supergirl, Swamp Thing, Wonder Woman
 
-## Corrected in version 0.14
+## Corrected in versions 0.14 and 0.14.3
 
-Version 0.13 and older compared some moves with the **wrong official number**, for example on Black Canary and Gorilla Grodd, and showed none for many others, for example on the Turtles. If you have an older version, [get the newest one](../../releases/latest).
+Older versions compared some moves with the **wrong official number**, for example on Black Canary, Gorilla Grodd and Atom, and showed none for many others, for example on the Turtles. If you have an older version, [get the newest one](../../releases/latest).
 
 The corrections come from the game's files and most have not been seen in a real match yet. If an official number surprises you, check it against the move list in the game. Some moves, mostly traits and gear moves, still have no official number.
 

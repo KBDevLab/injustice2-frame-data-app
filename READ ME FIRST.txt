@@ -1,4 +1,4 @@
-﻿INJUSTICE 2 FRAME DATA   (test version 0.14)
+﻿INJUSTICE 2 FRAME DATA   (test version 0.14.3)
 ===========================================
 
 Shows live frame data in Injustice 2 PRACTICE MODE: who can act first and by
@@ -51,6 +51,8 @@ Under the one    Moves that are fast enough to punish, with their startup.
 who blocked      Amber = needs perfect timing. It does not know the distance.
 Under the        GAP 2 = the blocker was free for 2 frames between two hits.
 attacker         On hit: the combo with its damage (35.0% = 350 points in game).
+                 OF THE BAR = the part of the health bar it took. That is shown when
+                 the points are not certain, for example with gear stats.
 PUNISH!          You hit them while they were recovering from a blocked move.
 
 Frame meter: green startup, red active, blue recovery, yellow hit or blocked.

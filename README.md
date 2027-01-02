@@ -43,7 +43,7 @@ The live numbers were compared with the official ones in real matches for these 
 | 🟡 Started | Black Manta, Dr. Fate, The Flash, Green Arrow, Harley Quinn, Superman |
 | ⬜ Not tried yet | The other 33 |
 
-Since version 0.14, the moves of every character are matched with the game's own table. That was done from the game's files, so most characters still need a real match to confirm it. The [character checklist](CHARACTERS.md) has the details and shows how you can help check your character.
+The moves of every character are matched with the game's own table. Since version 0.14.3, those matches are also checked against the game's move scripts, which confirm nearly all normals and strings. Most characters still need a real match to confirm the live numbers. The [character checklist](CHARACTERS.md) has the details and shows how you can help check your character.
 
 ## Good to know
 
@@ -51,6 +51,7 @@ Since version 0.14, the moves of every character are matched with the game's own
 - It is for offline practice and hides itself in other modes. Online modes have not been tested, so **close it before you play online**.
 - Some moves, mostly traits and gear moves, have no official number. The panel then shows only what was measured.
 - An F3 or B3 that bounces the opponent can show without its name.
+- Combo damage shows as OF THE BAR instead of points until a hit confirms the fighters' stats, or when you play with gear stats.
 - Less sure so far: numbers after hits in the air, Nightwing, mirror matches, the names of forward and back throws, and combo damage with gear stats.
 
 ## Updating
