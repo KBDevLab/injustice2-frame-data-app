@@ -33,18 +33,6 @@ No panels? Set the game to borderless or windowed. Fullscreen has not been teste
 
 Right-click the **+9** icon for more options, including the panel position. The [full guide](READ%20ME%20FIRST.txt) explains everything on the screen.
 
-## Which characters are checked?
-
-The live numbers were compared with the official ones in real matches for these characters so far:
-
-| Status | Characters |
-|---|---|
-| ✅ Checked | Brainiac, Darkseid |
-| 🟡 Started | Black Manta, Dr. Fate, The Flash, Green Arrow, Harley Quinn, Superman |
-| ⬜ Not tried yet | The other 33 |
-
-The moves of every character are matched with the game's own table. Since version 0.14.3, those matches are also checked against the game's move scripts, which confirm nearly all normals and strings. Most characters still need a real match to confirm the live numbers. The [character checklist](CHARACTERS.md) has the details and shows how you can help check your character.
-
 ## Good to know
 
 - It only reads the game. It never changes the game's memory or files, and it sends nothing over the internet.
@@ -52,6 +40,7 @@ The moves of every character are matched with the game's own table. Since versio
 - Some moves, mostly traits and gear moves, have no official number. The panel then shows only what was measured.
 - An F3 or B3 that bounces the opponent can show without its name.
 - Combo damage shows as OF THE BAR instead of points until a hit confirms the fighters' stats, or when you play with gear stats.
+- This is a test version: most characters have not been tried in a real match yet.
 - Less sure so far: numbers after hits in the air, Nightwing, mirror matches, the names of forward and back throws, and combo damage with gear stats.
 
 ## Updating
