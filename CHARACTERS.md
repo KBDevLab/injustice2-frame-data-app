@@ -31,11 +31,11 @@ A move counts when the number measured in a match was exactly the official one.
 
 ⬜ Aquaman, Atom, Atrocitus, Bane, Batman, Black Adam, Black Canary, Blue Beetle, Captain Cold, Catwoman, Cheetah, Cyborg, Damian Wayne (Robin), Deadshot, Donatello, Enchantress, Firestorm, Gorilla Grodd, Green Lantern, Hellboy, The Joker, Leonardo, Michelangelo, Poison Ivy, Raiden, Raphael, Red Hood, Scarecrow, Starfire, Sub-Zero, Supergirl, Swamp Thing, Wonder Woman
 
-## Known problem in version 0.13
+## Corrected in version 0.14
 
-Version 0.13 compares some moves with the **wrong official number**, for example on Black Canary and Gorilla Grodd. Many others show no official number, for example on the Turtles. This will be corrected in the next version.
+Version 0.13 and older compared some moves with the **wrong official number**, for example on Black Canary and Gorilla Grodd, and showed none for many others, for example on the Turtles. If you have an older version, [get the newest one](../../releases/latest).
 
-Until then, check a surprising official number against the move list in the game.
+The corrections come from the game's files and most have not been seen in a real match yet. If an official number surprises you, check it against the move list in the game. Some moves, mostly traits and gear moves, still have no official number.
 
 ## Help check your character
 
@@ -43,3 +43,5 @@ Until then, check a surprising official number against the move list in the game
 2. Do three normals, one string and one special, about two seconds apart.
 3. Look for **= OFFICIAL** on the panel. If you see **≠ OFFICIAL**, write down the character, the move and both numbers.
 4. Tell the person who gave you this link. Found it on X? Reply to that post.
+
+To see what your own play has confirmed, right-click the **+9** icon and choose **Which characters are checked**.

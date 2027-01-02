@@ -43,13 +43,14 @@ The live numbers were compared with the official ones in real matches for these 
 | 🟡 Started | Black Manta, Dr. Fate, The Flash, Green Arrow, Harley Quinn, Superman |
 | ⬜ Not tried yet | The other 33 |
 
-In version 0.13, some moves are compared with the wrong official number (for example on Black Canary and Gorilla Grodd) or have none (for example on the Turtles). The [character checklist](CHARACTERS.md) has the details and shows how you can help check your character.
+Since version 0.14, the moves of every character are matched with the game's own table. That was done from the game's files, so most characters still need a real match to confirm it. The [character checklist](CHARACTERS.md) has the details and shows how you can help check your character.
 
 ## Good to know
 
 - It only reads the game. It never changes the game's memory or files, and it sends nothing over the internet.
 - It is for offline practice and hides itself in other modes. Online modes have not been tested, so **close it before you play online**.
-- Known: Darkseid's 2,2,1+3 shows as 2,2,THROW, without its official number.
+- Some moves, mostly traits and gear moves, have no official number. The panel then shows only what was measured.
+- An F3 or B3 that bounces the opponent can show without its name.
 - Less sure so far: numbers after hits in the air, Nightwing, mirror matches, the names of forward and back throws, and combo damage with gear stats.
 
 ## Updating

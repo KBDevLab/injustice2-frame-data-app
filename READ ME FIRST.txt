@@ -1,4 +1,4 @@
-﻿INJUSTICE 2 FRAME DATA   (test version 0.13)
+﻿INJUSTICE 2 FRAME DATA   (test version 0.14)
 ===========================================
 
 Shows live frame data in Injustice 2 PRACTICE MODE: who can act first and by
@@ -55,7 +55,8 @@ PUNISH!          You hit them while they were recovering from a blocked move.
 
 Frame meter: green startup, red active, blue recovery, yellow hit or blocked.
 Resetting practice mode (Select) clears the panels too. Your ten best combos per
-character are saved while you play as player 1.
+character are saved while you play as player 1. Attempts that stopped early are
+left out when the full combo is in the list.
 
 
 GOOD TO KNOW
@@ -64,7 +65,11 @@ GOOD TO KNOW
 - It is made for offline practice. It hides itself everywhere else, but please
   close it before you play online.
 - It sends nothing over the internet.
-- Known: Darkseid's 2,2,1+3 shows as 2,2,THROW, without its official number.
+- Every character's moves are matched with the game's own table, but most
+  characters have not been tried in a real match yet. Right-click the icon >
+  "Which characters are checked" shows which ones your own play has confirmed.
+- Some moves (mostly traits and gear moves) have no official number: the panel
+  then shows only what was measured.
 - Less sure so far: numbers after hits in the air, Nightwing (the game mixes his
   data with Damian's), mirror matches (names can show as ?), and combo damage if
   you play with gear stats.
