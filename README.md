@@ -33,6 +33,18 @@ No panels? Set the game to borderless or windowed. Fullscreen has not been teste
 
 Right-click the **+9** icon for more options, including the panel position. The [full guide](READ%20ME%20FIRST.txt) explains everything on the screen.
 
+## Which characters are checked?
+
+The live numbers were compared with the official ones in real matches for these characters so far:
+
+| Status | Characters |
+|---|---|
+| ✅ Checked | Brainiac, Darkseid |
+| 🟡 Started | Black Manta, Dr. Fate, The Flash, Green Arrow, Harley Quinn, Superman |
+| ⬜ Not tried yet | The other 33 |
+
+In version 0.13, some moves are compared with the wrong official number (for example on Black Canary and Gorilla Grodd) or have none (for example on the Turtles). The [character checklist](CHARACTERS.md) has the details and shows how you can help check your character.
+
 ## Good to know
 
 - It only reads the game. It never changes the game's memory or files, and it sends nothing over the internet.
